@@ -1,17 +1,24 @@
-## Hi! I'am Daniel Sema 👋 
+# Hi, I'm Daniel Sema 👋
 
+**Junior IT Support Specialist based in Vantaa, Finland.**
 
-                 **** Daniel Sema/Danilegend ****
-- 🔭 I’m currently working on how to use the latest tools and technologies.
-- 🌱 As a fullstack developer, my career aspirations are to work with a team of designers to create beautiful, user-friendly software.
-- 💬 have experience with various web development technologies, such as HTML, CSS, JavaScript, and jQuery
-- 📫 How to reach me:  ## **https://dani-sema.netlify.app/**
-- (https://danilegend.github.io/portfolio/) or  <br>
-- or dansema2001@yahoo.com
+I help people and small businesses with Microsoft 365, Windows, and everyday IT problems — explained in simple language.
 
-### Languages & Tools 👋 
+## 🛠️ IT Support Skills
+Windows 10/11 · Microsoft 365 · Outlook · Entra ID · Intune · Autopilot · Windows Server / Active Directory · PowerShell · Helpdesk tickets (osTicket) · Printers and peripherals · TCP/IP and DNS basics · Remote support
 
-![githubProfile](https://user-images.githubusercontent.com/46860435/190427717-76dc2523-2269-497e-9f51-52a74a88eee3.jpg)
+## 💻 Supporting Skills
+HTML/CSS · JavaScript · React · Node.js · PHP · SQL/SQLite · Python · Excel · GitHub
 
+## 📌 Featured Projects
+- **[Active Directory Home Lab](https://github.com/Danilegend/Active-Directory-Home-Lab)** — Built a full company IT environment in VMware for my Taitotalo final project: Windows Server 2022, Active Directory, users and groups, Group Policy, and PowerShell.
+- **[Helpdesk Landing Page](https://github.com/Danilegend/Helpdesk)** — A simple helpdesk service page concept built with React and TypeScript.
+- **[My Portfolio Website](https://github.com/Danilegend/aiportfolio)** — This portfolio, built with Astro and Tailwind CSS, hosted on Netlify. It updates its Quote of the Day automatically every day with GitHub Actions.
 
+## 🌱 Currently
+- Completing IT Support studies at Taitotalo, Helsinki
+- Building my IT career and sharing simple tech tips for beginners as **Tech & Faith with Daniel**
 
+## 📫 Contact
+- Portfolio and CV: https://dani-sema.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/daniel-sema/
