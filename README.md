@@ -1,6 +1,6 @@
 # Hi, I'm Daniel Sema 👋
 
-**Junior IT Support Specialist based in Vantaa, Finland.**
+**IT Support Specialist based in Vantaa, Finland.**
 
 I help people and small businesses with Microsoft 365, Windows, and everyday IT problems — explained in simple language.
 
